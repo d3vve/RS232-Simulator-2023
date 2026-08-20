@@ -1,0 +1,45 @@
+e:\ewe\dokumenty\visual studio 2015\Projects\SymulatorRS232\SymulatorRS232\bin\Debug\SymulatorRS232.exe.config
+e:\ewe\dokumenty\visual studio 2015\Projects\SymulatorRS232\SymulatorRS232\bin\Debug\SymulatorRS232.exe
+e:\ewe\dokumenty\visual studio 2015\Projects\SymulatorRS232\SymulatorRS232\bin\Debug\SymulatorRS232.pdb
+e:\ewe\dokumenty\visual studio 2015\Projects\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.csprojResolveAssemblyReference.cache
+e:\ewe\dokumenty\visual studio 2015\Projects\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.NadajnikForm.resources
+e:\ewe\dokumenty\visual studio 2015\Projects\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.OdbiornikForm.resources
+e:\ewe\dokumenty\visual studio 2015\Projects\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.Properties.Resources.resources
+e:\ewe\dokumenty\visual studio 2015\Projects\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.csproj.GenerateResource.Cache
+e:\ewe\dokumenty\visual studio 2015\Projects\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.exe
+e:\ewe\dokumenty\visual studio 2015\Projects\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.pdb
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\bin\Debug\SymulatorRS232.exe.config
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\bin\Debug\SymulatorRS232.exe
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\bin\Debug\SymulatorRS232.pdb
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.csproj.AssemblyReference.cache
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.csproj.SuggestedBindingRedirects.cache
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.NadajnikForm.resources
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.OdbiornikForm.resources
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.Properties.Resources.resources
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.csproj.GenerateResource.cache
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.csproj.CoreCompileInputs.cache
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.exe
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.pdb
+C:\Users\Admin\Desktop\SymulatorRS232\SymulatorRS232\bin\Debug\SymulatorRS232.exe.config
+C:\Users\Admin\Desktop\SymulatorRS232\SymulatorRS232\bin\Debug\SymulatorRS232.exe
+C:\Users\Admin\Desktop\SymulatorRS232\SymulatorRS232\bin\Debug\SymulatorRS232.pdb
+C:\Users\Admin\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.NadajnikForm.resources
+C:\Users\Admin\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.OdbiornikForm.resources
+C:\Users\Admin\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.Properties.Resources.resources
+C:\Users\Admin\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.csproj.GenerateResource.cache
+C:\Users\Admin\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.exe
+C:\Users\Admin\Desktop\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.pdb
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\SymulatorRS232\bin\Debug\SymulatorRS232.exe.config
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\SymulatorRS232\bin\Debug\SymulatorRS232.exe
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\SymulatorRS232\bin\Debug\SymulatorRS232.pdb
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.csproj.AssemblyReference.cache
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.csproj.SuggestedBindingRedirects.cache
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.NadajnikForm.resources
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.OdbiornikForm.resources
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.Properties.Resources.resources
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.csproj.GenerateResource.cache
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.csproj.CoreCompileInputs.cache
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.exe
+C:\Users\kamil\Desktop\SymulatorRS232\SymulatorRS232\SymulatorRS232\obj\Debug\SymulatorRS232.pdb
